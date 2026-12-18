@@ -1,9 +1,9 @@
-default_branch: seventeen
+default_branch: seventeen-qpr2
 
 repos:
   - name: PixelOS-AOSP/android_frameworks_base
     path: frameworks/base
-    branch: seventeen
+    branch: seventeen-qpr2
     translate_attributes: false
     files:
       - core/res/res/values/custom_strings.xml
@@ -11,7 +11,7 @@ repos:
 
   - name: PixelOS-AOSP/android_packages_apps_Settings
     path: packages/apps/Settings
-    branch: seventeen
+    branch: seventeen-qpr2
     files:
       - res/values/custom_strings.xml
 
@@ -27,7 +27,7 @@ repos:
 
   - name: PixelOS-AOSP/android_packages_apps_Updater
     path: packages/apps/Updater
-    branch: seventeen
+    branch: seventeen-qpr2
     files:
       - app/src/main/res/values/strings.xml
 

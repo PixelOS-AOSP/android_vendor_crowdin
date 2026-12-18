@@ -44,4 +44,4 @@ jobs:
             --no-progress --no-colors \
             --project-id "$CROWDIN_PROJECT_ID" \
             --token "$CROWDIN_PERSONAL_TOKEN" \
-            --branch seventeen
+            --branch seventeen-qpr2
