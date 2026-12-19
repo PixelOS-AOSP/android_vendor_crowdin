@@ -344,9 +344,20 @@
     <string name="wifi_hotspot_unblock_client_dialog_text">The device \"<xliff:g id="device_name">%1$s</xliff:g>\" will be able to connect to this hotspot</string>
     <string name="wifi_hotspot_client_manager_footer_text">No clients are currently available. Connected and blocked devices will be listed here when available.</string>
 
-    <!-- Status bar -->
-    <string name="icon_manager_title">Status bar</string>
-    <string name="icon_manager_summary">Control visibility of status bar icons</string>
+    <!-- Status bar icons -->
+    <string name="status_bar_icon_rotate_title">Auto-rotate screen</string>
+    <string name="status_bar_icon_headset_title">Headset</string>
+    <string name="status_bar_icon_managed_profile_title">Work profile</string>
+    <string name="status_bar_icon_cast_title">Cast</string>
+    <string name="status_bar_icon_hotspot_title">Hotspot</string>
+    <string name="status_bar_icon_bluetooth_title">Bluetooth</string>
+    <string name="status_bar_icon_zen_title">Do Not Disturb</string>
+    <string name="status_bar_icon_wifi_title">Wi-Fi</string>
+    <string name="status_bar_icon_ethernet_title">Ethernet</string>
+    <string name="status_bar_icon_mobile_title">Mobile data</string>
+    <string name="status_bar_icon_airplane_title">Airplane mode</string>
+    <string name="status_bar_icon_vpn_title">VPN</string>
+    <string name="status_bar_icon_alarm_clock_title">Alarm</string>
 
     <!-- Notch: Full screen apps -->
     <string name="display_cutout_force_fullscreen_title">Full screen apps</string>
@@ -365,23 +376,6 @@
     <!-- Three-fingers-swipe to screenshot -->
     <string name="three_finger_gesture">Swipe to screenshot</string>
     <string name="three_finger_gesture_summary">Swipe down with three fingers to take a screenshot</string>
-
-    <!-- Status bar - Network Traffic -->
-    <string name="network_traffic_settings_title">Network traffic monitor</string>
-    <string name="network_traffic_settings_summary">Show current network traffic levels in the status bar</string>
-    <string name="network_traffic_mode_title">Display mode</string>
-    <string name="network_traffic_mode_disable">Disabled</string>
-    <string name="network_traffic_mode_up">Upload only</string>
-    <string name="network_traffic_mode_down">Download only</string>
-    <string name="network_traffic_mode_all">Upload and download</string>
-    <string name="network_traffic_autohide">Auto hide</string>
-    <string name="network_traffic_autohide_summary">Hide the traffic monitor when there is no activity</string>
-    <string name="network_traffic_units_title">Traffic measurement units</string>
-    <string name="network_traffic_units_kilobits">Kilobits per second (kb/s)</string>
-    <string name="network_traffic_units_megabits">Megabits per second (Mb/s)</string>
-    <string name="network_traffic_units_kilobytes">Kilobytes per second (kB/s)</string>
-    <string name="network_traffic_units_megabytes">Megabytes per second (MB/s)</string>
-    <string name="network_traffic_units_auto">Automatic (kB/s or MB/s)</string>
 
     <!-- Locale Picker -->
     <string name="clear_search_query_description">Clear query</string>
@@ -410,6 +404,8 @@
     <string name="spoofing_title">Spoofing</string>
     <string name="spoofing_summary">Play Integrity, device identity, and app overrides</string>
     <string name="spoofing_integrity_category">Integrity</string>
+    <string name="cert_overlay_title">Spoof certified properties</string>
+    <string name="cert_overlay_summary">Build fields for Play Services and the Play Store. Play Services restarts when this changes</string>
     <string name="spoofing_identity_category">Device identity</string>
     <string name="spoofing_app_specific_category">App-specific overrides</string>
     <string name="tricky_store_title">Attestation</string>
@@ -418,6 +414,7 @@
     <string name="play_integrity_fix_summary">Fingerprint and build fields served to DroidGuard</string>
     <string name="spoofing_pixel_props_title">Pixel props</string>
     <string name="spoofing_pixel_props_summary">Spoof selected apps as a Pixel</string>
+    <string name="pixel_props_fetch_catalog">Fetch a fingerprint catalog first. The model list comes from that catalog.</string>
     <string name="spoofing_photos_title">Google Photos</string>
     <string name="spoofing_photos_summary">Spoof Google Photos as a Pixel XL</string>
     <string name="spoofing_reset_defaults_title">Reset to defaults</string>
@@ -452,7 +449,8 @@
     <string name="pif_spoof_signature_title">Spoof ROM signature</string>
     <string name="pif_spoof_signature_summary">Experimental signature presented to DroidGuard</string>
     <string name="pif_vending_finger_title">Play Store fingerprint</string>
-    <string name="pif_vending_finger_summary">Also present the fingerprint to the Play Store. Leave off unless you need it</string>
+    <string name="pif_vending_finger_summary">Also present the fingerprint to the Play Store. Clear Play Store data after changing this</string>
+    <string name="pif_vending_finger_wipe_message">Play Store keeps the previous fingerprint in its data. Clear Play Store data for this change to take effect? This signs you out and clears its local cache and download queue.</string>
     <string name="pif_vending_finger_custom">Custom Play Store fingerprint: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
     <string name="pif_vending_sdk_title">Spoof Play Store SDK</string>
     <string name="pif_vending_sdk_summary">Present SDK 32 to the Play Store. Never raised above the real SDK. Leave off unless testing</string>
@@ -492,4 +490,15 @@
     <string name="spoof_show_system">Show system apps</string>
     <string name="spoof_filter">Filter</string>
     <string name="spoof_no_apps">No matching apps</string>
+
+    <!-- Charging optimization (Pixel layout) -->
+    <string name="charging_optimization_mode_adaptive_title">Adaptive Charging</string>
+    <string name="charging_optimization_mode_adaptive_summary">Finishes charging to 100% right before your next alarm</string>
+    <string name="charging_optimization_mode_limit_title">Limit to <xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="charging_optimization_mode_limit_summary">Your device will only charge to <xliff:g id="percent">%1$d</xliff:g>%% battery</string>
+    <string name="charging_optimization_footer_off">To help extend battery lifespan, turn on charging optimization</string>
+    <string name="charging_optimization_footer_manual">Your saved charging schedule is active. Selecting another option will replace it.</string>
+    <string name="charging_optimization_footer_adaptive">To extend battery lifespan, Adaptive Charging holds the charge and finishes charging before your next alarm. If no alarm is set, your device charges normally.</string>
+    <string name="charging_optimization_footer_limit">This helps extend battery lifespan. Charging stops at the limit while the device stays plugged in.</string>
+    <string name="charging_optimization_illustration_description">Charging optimization animation</string>
 </resources>
