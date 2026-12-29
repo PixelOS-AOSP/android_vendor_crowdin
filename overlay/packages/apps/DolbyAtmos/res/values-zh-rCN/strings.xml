@@ -5,8 +5,8 @@
 -->
 <resources>
     <!-- Dolby Atmos -->
-    <string name="dolby_title">杜比全景音</string>
-    <string name="dolby_enable">使用杜比全景音</string>
+    <string name="dolby_title">杜比全景声</string>
+    <string name="dolby_enable">使用杜比全景声</string>
     <string name="dolby_profile_title">选择一个配置文件</string>
     <string name="dolby_preset">图形均衡器</string>
     <string name="dolby_off">关闭</string>
